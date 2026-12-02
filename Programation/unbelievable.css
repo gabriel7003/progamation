@@ -1,0 +1,63 @@
+.fundo {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    width: 650px;
+    margin: -8px;
+    height: 731px;
+    text-align: center;
+}
+
+.imagem img{
+   position: fixed;
+   right: 303px;
+   top: 0px;
+   height: 731px;
+}
+
+.imagem1 img{
+    position: fixed;
+    right: 100px;
+    top: 0px;
+    height: 731px;
+}
+
+.imagem2 img{
+    position: fixed;
+    right: 0px;
+    top: 0px;
+    height: 731px;
+}
+
+.imagem3 img{
+    position: fixed;
+    right: -180px;
+    top: 0px;
+    height: 731px;
+}
+
+.imagem4 img{
+    position: fixed;
+    right: -300px;
+    top: 0px;
+    height: 731px;
+}
+
+.tituloo {
+    margin-top: 100px;
+}
+
+.email {
+    margin: 30px;
+}
+
+.idade {
+    margin: 30px;
+}
+
+.senha {
+    margin: 30px;
+}
+
+.gender {
+    margin: 50px;
+}
